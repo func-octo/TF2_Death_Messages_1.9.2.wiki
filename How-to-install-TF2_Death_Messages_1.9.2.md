@@ -1,15 +1,15 @@
 # v Important Stuff About the Two Branches
-* master
-* -Pack Version: **1.1**
-* -Compatible Game versions: **1.8+**
-* -Made for: **Vanilla Minecraft**
-* -Pack Description: Changes all death messages to TF2 styled ones.
+* **master**
+* Pack Version: **1.1**
+* Compatible Game versions: **1.8+**
+* Made for: **Vanilla Minecraft**
+* Pack Description: Changes all death messages to TF2 styled ones.
 
-* Bukkit_Server
-* -Pack Version: **1.1**
-* -Compatible Game Versions: **1.8+**
-* -Made for: **Bukkit server Hosts**;**Users of Bukkit servers**
-* -Pack Description: Same version as master, but includes color formatting for Bukkit servers.
+* **Bukkit_Server**
+* Pack Version: **1.1**
+* Compatible Game Versions: **1.8+**
+* Made for: **Bukkit server Hosts**;**Users of Bukkit servers**
+* Pack Description: Same version as master, but includes color formatting for Bukkit servers.
 
 # Choosing the Right Branch
 1. If you want to use this with vanilla minecraft, select the 'master' branch. If you are using this to go on a Bukkit server/host a Bukkit server, choose the 'Bukkit_Server' branch.
